@@ -26,33 +26,46 @@ My focus is on combining Infrastructure Engineering with Artificial Intelligence
 
 ### ☁️ Cloud Computing
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=aws](https://skillicons.dev/icons?i=aws)" height="45" alt="AWS"/> \</p>
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=aws](https://skillicons.dev/icons?i=aws)" height="45" alt="AWS"/>
+\</p>
 
 ### ⚙️ DevOps & Automation
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=git,github,docker,kubernetes,terraform,jenkins,ansible,python,bash](https://skillicons.dev/icons?i=git,github,docker,kubernetes,terraform,jenkins,ansible,python,bash)" height="45" alt="DevOps tools"/> \</p>
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,docker,kubernetes,terraform,jenkins,ansible,python,bash](https://skillicons.dev/icons?i=git,github,docker,kubernetes,terraform,jenkins,ansible,python,bash)" height="45" alt="DevOps tools"/>
+\</p>
 
 ### 🐧 Operating Systems
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=linux,ubuntu,redhat,fedora](https://skillicons.dev/icons?i=linux,ubuntu,redhat,fedora)" height="45" alt="Operating systems"/> \</p>
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=linux,ubuntu,redhat,fedora](https://skillicons.dev/icons?i=linux,ubuntu,redhat,fedora)" height="45" alt="Operating systems"/>
+\</p>
 
 **Also:** IBM AIX
 
 ### 🖥️ Virtualization
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=vmware](https://skillicons.dev/icons?i=vmware)" height="45" alt="VMware"/> \</p>
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=vmware](https://skillicons.dev/icons?i=vmware)" height="45" alt="VMware"/>
+\</p>
 
 **Technologies:** VMware, VirtualBox, KVM, Hypervisors, Virtual Machines, Virtual Networking
 
 ### 🤖 AI Development
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=python,fastapi,flask](https://skillicons.dev/icons?i=python,fastapi,flask)" height="45" alt="AI development"/>   \<img src="[https://cdn.simpleicons.org/anthropic/D97757](https://cdn.simpleicons.org/anthropic/D97757)" height="45" alt="Claude AI"/> \</p>
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,fastapi,flask](https://skillicons.dev/icons?i=python,fastapi,flask)" height="45" alt="AI development"/>
+&#x20; \<img src="[https://cdn.simpleicons.org/anthropic/D97757](https://cdn.simpleicons.org/anthropic/D97757)" height="45" alt="Claude AI"/>
+\</p>
 
 **Technologies:** Claude AI, LLMs, AI Agents, Prompt Engineering, AI Application Development, API Integration
 
 ### 📊 Monitoring & Observability
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=grafana,prometheus](https://skillicons.dev/icons?i=grafana,prometheus)" height="45" alt="Monitoring tools"/> \</p>
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=grafana,prometheus](https://skillicons.dev/icons?i=grafana,prometheus)" height="45" alt="Monitoring tools"/>
+\</p>
 
 ### 💻 Development Tools
 
@@ -100,14 +113,9 @@ Building hands-on labs covering Linux, AWS, Docker, Kubernetes, networking, and 
 
 ## 📊 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165" alt="GitHub statistics"/>
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" alt="Top languages"/>
-\</p>
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=usmanafzal26&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=usmanafzal26\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165" alt="GitHub statistics"/>   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=usmanafzal26&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=usmanafzal26\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" alt="Top languages"/> \</p>
 
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME\&theme=tokyonight\&hide_border=true)" alt="GitHub contribution streak"/>
-\</p>
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=usmanafzal26&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=usmanafzal26\&theme=tokyonight\&hide_border=true)" alt="GitHub contribution streak"/> \</p>
 
 ---
 
@@ -120,15 +128,15 @@ Building hands-on labs covering Linux, AWS, Docker, Kubernetes, networking, and 
 ## 🤝 Let's Connect
 
 \<p align="left">
-&#x20; \<a href="https://www.linkedin.com/in/usmanafzal00/">
+&#x20; \<a href="[https://www.linkedin.com/in/usmanafzal00/](https://www.linkedin.com/in/usmanafzal00/)">
 &#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" alt="LinkedIn"/>
 &#x20; \</a>
-&#x20; \<a href="https://github.com/usmanafzal26">
+&#x20; \<a href="[https://github.com/usmanafzal26](https://github.com/usmanafzal26)">
 &#x20;   \<img src="[https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge\&logo=github)" alt="GitHub"/>
 &#x20; \</a>
 \</p>
 
-📧 Email: usmanafzal26.it@gmail.com
+📧 Email: [usmanafzal26.it@gmail.com](mailto\:usmanafzal26.it@gmail.com)
 
 ---
 
