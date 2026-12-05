@@ -97,33 +97,6 @@ Building hands-on labs covering Linux, AWS, Docker, Kubernetes, networking, and 
 
 ---
 
-## 📚 Currently Exploring
-
-- Advanced Linux & System Administration
-- AWS Cloud Architecture & Networking
-- Docker & Kubernetes
-- Terraform & Infrastructure as Code
-- VMware & Virtualization Technologies
-- Claude AI & LLM Development
-- AI Agents & Intelligent Applications
-- CI/CD & Monitoring
-- Automation & Scripting
-
----
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=usmanafzal26&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub statistics"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=usmanafzal26&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top languages"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=usmanafzal26&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
-</p>
-
----
-
 ## 💡 My Engineering Philosophy
 
 > Don't just learn technology. Understand it, experiment with it, build with it, break it, troubleshoot it, and make it better.
